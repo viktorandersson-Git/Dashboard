@@ -1,6 +1,6 @@
 function getWeatherText(code) {
     if (code === 0) return "Klart";
-    if (code >= 1 && code <= 3) return "Molnigt";
+    if (code >= 1 && code <= 3) return "molnigt";
     if (code >= 45 && code <= 48) return "Dimma";
     if (code >= 51 && code <= 67) return "Regn";
     if (code >= 71 && code <= 77) return "Snö";
@@ -99,7 +99,6 @@ async function getWeather() {
                 tempEl.textContent = `${Math.round(data.current.temperature_2m)}°C`;
                 textEl.textContent = getWeatherText(data.current.weather_code);
             } else {
-                // KORT 2 & 3 (FRAMTIDEN): Visa max-vädret för den dagen
                 iconEl.textContent = getWeatherIcon(dailyCodes[i]);
                 tempEl.textContent = `${Math.round(maxTemps[i])}°C`;
                 textEl.textContent = getWeatherText(dailyCodes[i]);
@@ -109,7 +108,6 @@ async function getWeather() {
             infoDiv.append(dayNameEl, tagsDiv);
             dayCard.append(iconEl, infoDiv);
 
-            // Lägg kortet på skärmen
             weatherBox.append(dayCard);
         }
     } catch (error) {
