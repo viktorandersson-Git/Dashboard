@@ -14,8 +14,6 @@ async function changeBackground() {
         const imageUrl = data.urls.regular;
 
         document.body.style.backgroundImage = `url('${imageUrl}')`;
-        document.body.style.backgroundSize = "cover";
-        document.body.style.backgroundPosition = "center";
     } catch (error) {
         console.error("Kunde inte hämta bild:", error);
     } finally {

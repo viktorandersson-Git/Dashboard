@@ -24,10 +24,10 @@ function displayLinks() {
         const div = document.createElement("div");
         div.classList.add("link-box");
 
-        const aEl = document.createElement("a");
-        aEl.href = link.url;
-        aEl.target = "_blank";
-        aEl.textContent = link.name;
+        const aLink = document.createElement("a");
+        aLink.href = link.url;
+        aLink.target = "_blank";
+        aLink.textContent = link.name;
 
         const deleteBtn = document.createElement("button");
         deleteBtn.classList.add("delete-btn");
@@ -36,7 +36,7 @@ function displayLinks() {
         minusSpan.classList.add("minus");
 
         deleteBtn.append(minusSpan);
-        div.append(aEl, deleteBtn);
+        div.append(aLink, deleteBtn);
 
         deleteBtn.addEventListener("click", () => {
             myLinks.splice(index, 1);

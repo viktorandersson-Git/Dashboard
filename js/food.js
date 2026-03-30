@@ -12,29 +12,29 @@ async function getFoodInspiration() {
 
         foodContent.textContent = "";
 
-        const imgEl = document.createElement("img");
-        imgEl.src = meal.strMealThumb;
-        imgEl.alt = meal.strMeal;
-        imgEl.classList.add("food-image");
+        const foodImg = document.createElement("img");
+        foodImg.src = meal.strMealThumb;
+        foodImg.alt = meal.strMeal;
+        foodImg.classList.add("food-image");
 
-        const titleEl = document.createElement("h3");
-        titleEl.textContent = meal.strMeal;
-        titleEl.classList.add("food-title");
+        const foodTitle = document.createElement("h3");
+        foodTitle.textContent = meal.strMeal;
+        foodTitle.classList.add("food-title");
 
-        const categoryEl = document.createElement("span");
-        categoryEl.textContent = `${meal.strArea} ${meal.strCategory}`;
-        categoryEl.classList.add("food-category");
+        const foodCategory = document.createElement("span");
+        foodCategory.textContent = `${meal.strArea} ${meal.strCategory}`;
+        foodCategory.classList.add("food-category");
 
-        const linkEl = document.createElement("a");
-        linkEl.href = recipeLink;
-        linkEl.target = "_blank";
-        linkEl.textContent = "Visa Recept";
-        linkEl.classList.add("food-link");
+        const foodLinks = document.createElement("a");
+        foodLinks.href = recipeLink;
+        foodLinks.target = "_blank";
+        foodLinks.textContent = "Visa Recept";
+        foodLinks.classList.add("food-link");
 
-        foodContent.append(imgEl, titleEl, categoryEl, linkEl);
+        foodContent.append(foodImg, foodTitle, foodCategory, foodLinks);
     } catch (error) {
         console.error("Fel vid mat-hämtning:", error);
-        foodContent.textContent = "Kunde inte ladda dagens recept. 😢";
+        foodContent.textContent = "Kunde inte ladda dagens recept.";
     }
 }
 
