@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Dashboard</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <header>
+            <div class="timeDate">
+                <p id="clock"></p>
+                <p id="date"></p>
+            </div>
+
+            <h1 id="user-header">HEJ</h1>
+        </header>
+        <main>
+            <div class="box-container">
+                <h3 class="box-title">Snabblänkar</h3>
+
+                <button id="open-modal-btn" class="add-links-btn">
+                    Lägg till länk
+                </button>
+            </div>
+            <div class="box-container">
+                <h3 class="box-title">Dagens väder</h3>
+                <div id="weather-box"></div>
+            </div>
+            <div class="box-container" id="food-box">
+                <h2 class="box-title">Dagens Recept</h2>
+                <div id="food-content" class="food-wrapper">
+                    Hämtar mat-inspiration...
+                </div>
+                <button id="new-recipe-btn" class="action-btn">
+                    Nytt recept 🎲
+                </button>
+            </div>
+            <div class="box-container">
+                <h3 class="box-title">Anteckningar</h3>
+                <textarea
+                    id="note-area"
+                    placeholder="Skriv dina Anteckningar här..."
+                ></textarea>
+            </div>
+        </main>
+        <footer>
+            <button id="change-bg-btn">
+                <span class="icon">🔄</span> Slumpa ny bakgrund
+            </button>
+        </footer>
+        <div id="link-modal" class="modal-overlay">
+            <div class="modal-content">
+                <h3>Lägg till ny länk</h3>
+                <input
+                    type="text"
+                    id="link-name"
+                    placeholder="Namn (t.ex. Google)"
+                />
+                <input
+                    type="url"
+                    id="link-url"
+                    placeholder="Webbadress (https://....)"
+                />
+                <div class="modal-btns">
+                    <button id="save-link-btn">Spara</button>
+                    <button id="close-modal-btn">Avbryt</button>
+                </div>
+            </div>
+        </div>
+        <script src="./js/background.js"></script>
+        <script src="./js/weather.js"></script>
+        <script src="./js/headline.js"></script>
+        <script src="./js/dateTime.js"></script>
+        <script src="./js/links.js"></script>
+        <script src="./js/notes.js"></script>
+        <script src="./js/food.js"></script>
+    </body>
+</html>
