@@ -16,4 +16,4 @@ function updateDateTime() {
     document.getElementById("date").innerText = dateString;
 }
 updateDateTime();
-setInterval(updateDateTime, 100);
+setInterval(updateDateTime, 10000);

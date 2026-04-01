@@ -25,6 +25,7 @@ function getDayName(dateString, index) {
     if (index === 1) return "Imorgon";
 
     const date = new Date(dateString);
+    
     const days = [
         "Söndag",
         "Måndag",
